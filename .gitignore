@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.env
+
+# Virtual envs
+venv/
+env/
+
+# Byte-compiled / logs
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Docker
+docker-compose.override.yml
+
+#  caches
+runtime/__pycache__/
+core/__pycache__/
+llm/__pycache__/
+
